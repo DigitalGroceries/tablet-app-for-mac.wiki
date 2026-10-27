@@ -8,7 +8,7 @@ A free alternative to the Wacom driver for Apple silicon Macs. Wacom's last Intu
 
 The Tablet App for Mac is laid out like the original Wacom app interface, so there is nothing new to learn. Tested with a Wacom Intuos4 on macOS 27 Golden Gate on an Apple silicon Mac.
 
-**[⬇ Download the latest version](https://github.com/DigitalGroceries/tablet-app-for-mac/releases/latest/download/Tablet-App-for-Mac.dmg)** · [Website](https://digitalgroceries.github.io/tablet-app-for-mac/) · [User manual](https://digitalgroceries.github.io/tablet-app-for-mac/help/) · [What's new](https://digitalgroceries.github.io/tablet-app-for-mac/releases/)
+**[⬇ Download the latest version](https://github.com/DigitalGroceries/tablet-app-for-mac/releases/latest/download/Tablet-App-for-Mac.dmg)** · [Website](https://digitalgroceries.github.io/tablet-app-for-mac/) · [User manual](https://digitalgroceries.github.io/tablet-app-for-mac/help/) · [Supported tablets](https://digitalgroceries.github.io/tablet-app-for-mac/tablets/) · [What's new](https://digitalgroceries.github.io/tablet-app-for-mac/releases/)
 
 ## What it does
 
@@ -26,7 +26,7 @@ The Tablet App for Mac is laid out like the original Wacom app interface, so the
 ## Screenshots
 
 ### Home
-![Home page of Tablet App for Mac, with Check for updates now and Go back to Version 13](https://digitalgroceries.github.io/tablet-app-for-mac/assets/shots/02-home-overview.png)
+![Home page of Tablet App for Mac, Version 16 BETA 1, with Check for updates now and Go back to Version 15](https://digitalgroceries.github.io/tablet-app-for-mac/assets/shots/02-home-overview.png)
 
 Your tablets and updates. Running a BETA? **Go back** returns you to the stable version.
 
