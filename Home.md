@@ -2,11 +2,11 @@
 
 <img src="https://digitalgroceries.github.io/tablet-app-for-mac/assets/hero/hero@1x.png" alt="Tablet App for Mac icon: a drawing tablet and pen in a macOS window" width="280">
 
-**Your Mac tablet, set up the Wacom way.**
+**Your Wacom tablet, set up the Wacom way.**
 
-A free alternative to Wacom drivers for Apple silicon Macs. Wacom's last Intuos4 driver (6.3.41, 2020) only supports macOS 11 and earlier. Tablet App for Mac continues from where it left off, bringing your trusted Wacom tablets back to life on modern systems.
+A free alternative to the Wacom driver for Apple silicon Macs. Wacom's last Intuos driver only supports up to macOS 11. The Tablet App for Mac takes over from there, and brings back to life your trusted Wacom tablets.
 
-Laid out like the original Wacom app, so there's nothing new to learn. Tested with a Wacom Intuos4 on an Apple silicon Mac running macOS 27.0.1 Golden Gate.
+The Tablet App for Mac is laid out like the original Wacom app interface, so there is nothing new to learn. Tested with a Wacom Intuos4 on macOS 27 Golden Gate on an Apple silicon Mac.
 
 **[⬇ Download the latest version](https://github.com/DigitalGroceries/tablet-app-for-mac/releases/latest/download/Tablet-App-for-Mac.dmg)** · [Website](https://digitalgroceries.github.io/tablet-app-for-mac/) · [User manual](https://digitalgroceries.github.io/tablet-app-for-mac/help/) · [What's new](https://digitalgroceries.github.io/tablet-app-for-mac/releases/)
 
